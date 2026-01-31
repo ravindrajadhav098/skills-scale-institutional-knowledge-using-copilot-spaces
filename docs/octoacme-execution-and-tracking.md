@@ -3,7 +3,7 @@
 ## Purpose
 Guidance for managing day-to-day execution and tracking progress toward project milestones.
 
-## Team Rhythm
+## Team Rhythm   test
 - Daily standups (15 min) — focus on progress, blockers, dependencies
 - Weekly delivery sync — show progress, updates, and flagged risks
 - Demo/Review at the end of each sprint or milestone
